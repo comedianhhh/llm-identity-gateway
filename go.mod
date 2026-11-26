@@ -1,4 +1,4 @@
-module github.com/comedianhhh/tsgate
+module github.com/comedianhhh/llm-identity-gateway
 
 go 1.22
 

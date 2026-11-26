@@ -11,10 +11,10 @@ import (
 	"testing"
 	"time"
 
-	"github.com/comedianhhh/tsgate/internal/audit"
-	"github.com/comedianhhh/tsgate/internal/identity"
-	"github.com/comedianhhh/tsgate/internal/metrics"
-	"github.com/comedianhhh/tsgate/internal/policy"
+	"github.com/comedianhhh/llm-identity-gateway/internal/audit"
+	"github.com/comedianhhh/llm-identity-gateway/internal/identity"
+	"github.com/comedianhhh/llm-identity-gateway/internal/metrics"
+	"github.com/comedianhhh/llm-identity-gateway/internal/policy"
 )
 
 // capture is an audit.Sink that keeps events so tests can assert on the

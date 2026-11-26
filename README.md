@@ -1,6 +1,8 @@
-# tsgate
+# llm-identity-gateway
 
 An identity-aware LLM gateway that runs **on a tailnet** instead of on a public port.
+
+The binary and the tailnet hostname are still called `tsgate` (short for tailnet gateway).
 
 Callers reach it over Tailscale and never hold the upstream API key. The gateway resolves who
 they are from the connection, decides whether that identity may call that model, forwards the
